@@ -1,0 +1,18 @@
+{
+  "ambientocclusion": false,
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "particle": "swiftstone:block/swiftstone_wire_dot",
+    "face": "swiftstone:block/swiftstone_wire_line"
+  },
+  "elements": [
+    {   "from": [ 0, 0, 0.025 ],
+      "to": [ 16, 16.05, 0.025 ],
+      "shade": false,
+      "faces": {
+        "south": { "uv": [ 0, 0, 16, 16 ], "texture": "#face", "tintindex": 0 },
+        "north": { "uv": [ 16, 0, 0, 16 ], "texture": "#face", "tintindex": 0 }
+      }
+    }
+  ]
+}
